@@ -1,10 +1,10 @@
 // Project images
 import NextJobs from "@/assets/images/nextjobs.png";
-import TweetSphere from "@/assets/images/tweetsphere.png";
+// import TweetSphere from "@/assets/images/tweetsphere.png";
 import FitFusion from "@/assets/images/fit-fusion-ai.png";
 import Flixify from "@/assets/images/flixify.png";
 import FeedbackWidget from "@/assets/images/feedback-widget.png";
-import ReactAdminDashboard from "@/assets/images/react-admin-dashboard.png";
+// import ReactAdminDashboard from "@/assets/images/react-admin-dashboard.png";
 import TgibLinkNest from "@/assets/images/tgib-linknest.png";
 import cdms from "@/assets/images/cdms.jpg";
 import NeeomDesigns from "@/assets/images/neeomdesigns.png";
@@ -45,21 +45,23 @@ export const portfolioProjects = [
       { title: "Form actions & validation" },
       { title: "Improved App usage with NextJS Server Actions" },
     ],
+    showLink: true,
     link: "https://next-jobs-ten.vercel.app/",
     image: NextJobs,
   },
-  {
-    company: "Personal Project",
-    year: "2024",
-    title: "Tweet Sphere",
-    achievements: [
-      { title: "Register/Login and start posting" },
-      { title: "Photo Storage using Cloudinary" },
-      { title: "Validations using React-Query" },
-    ],
-    link: "https://tweet-sphere.onrender.com",
-    image: TweetSphere,
-  },
+  // {
+  //   company: "Personal Project",
+  //   year: "2024",
+  //   title: "Tweet Sphere",
+  //   achievements: [
+  //     { title: "Register/Login and start posting" },
+  //     { title: "Photo Storage using Cloudinary" },
+  //     { title: "Validations using React-Query" },
+  //   ],
+  //   showLink: false,
+  //   link: "https://tweet-sphere.onrender.com",
+  //   image: TweetSphere,
+  // },
   {
     company: "Personal Project",
     year: "2024",
@@ -68,6 +70,7 @@ export const portfolioProjects = [
       { title: "Complex AI Algorithms in application" },
       { title: "Safe and secure data storage in Postgres" },
     ],
+    showLink: true,
     link: "https://fit-fusion-ai-lvs-sandeep-kumar.vercel.app/",
     image: FitFusion,
   },
@@ -80,6 +83,7 @@ export const portfolioProjects = [
       { title: "Movie Database from TMDB API" },
       { title: "Sleek and Attractive UI" },
     ],
+    showLink: false,
     link: "https://flixify-netflix-clone.onrender.com",
     image: Flixify,
   },
@@ -92,21 +96,22 @@ export const portfolioProjects = [
       { title: "Personal Dashboard for project details" },
       { title: "Premium payments using Stripe" },
     ],
+    showLink: false,
     link: "https://saas-feedback-dashboard.vercel.app/",
     image: FeedbackWidget,
   },
-  {
-    company: "Personal Project",
-    year: "2024",
-    title: "Admin Dashboard",
-    achievements: [
-      { title: "Clean Data Visualisation" },
-      { title: "Bar, Pie & Line Charts using Re-charts" },
-      { title: "Modern and attractive UI" },
-    ],
-    link: "https://react-admin-dashboard-fawn-theta.vercel.app/",
-    image: ReactAdminDashboard,
-  },
+  // {
+  //   company: "Personal Project",
+  //   year: "2024",
+  //   title: "Admin Dashboard",
+  //   achievements: [
+  //     { title: "Clean Data Visualisation" },
+  //     { title: "Bar, Pie & Line Charts using Re-charts" },
+  //     { title: "Modern and attractive UI" },
+  //   ],
+  //   link: "https://react-admin-dashboard-fawn-theta.vercel.app/",
+  //   image: ReactAdminDashboard,
+  // },
   {
     company: "AIPTEK",
     year: "2025",
@@ -116,6 +121,7 @@ export const portfolioProjects = [
       { title: "Secure role based authentication for students and lecturers" },
       { title: "Efficient QR code generation and scanning" },
     ],
+    showLink: false,
     link: "",
     image: TgibLinkNest,
   },
@@ -130,22 +136,38 @@ export const portfolioProjects = [
       { title: "UID management for real time inventory updates" },
       { title: "Clean data visualisation with dashboards" },
     ],
-    link: "",
+    showLink: false,
+    link: "https://tirumala.aipteck.com",
     image: cdms,
   },
   {
-    company: "Freelance Project (SVR)", 
+    company: "Freelance Project (SVR)",
     year: "2025",
-    title: "Neeom Designs", 
+    title: "Neeom Designs",
     achievements: [
       { title: "E-commerce website for interior design" },
       { title: "Secure role based authentication" },
-      { title: "Large Image upload handling"}, 
-      { title: "Image optimization and faster load times"}
-      ],
-      link: "https://www.neeomdesigns.com/",
-      image: NeeomDesigns,
-  }
+      { title: "Large Image upload handling" },
+      { title: "Image optimization and faster load times" },
+    ],
+    showLink: false,
+    link: "https://www.neeomdesigns.com/",
+    image: NeeomDesigns,
+  },
+  {
+    company: "Wyto",
+    year: "2026",
+    title: "Flowpipe Payments Onboarding",
+    achievements: [
+      { title: "Secure step based architecture" },
+      { title: "Third party API integration for KYC" },
+      { title: "End to end development ownership" },
+      { title: "PCI DSS v4.x grade authentication" },
+    ],
+    showLink: true,
+    link: "https://dashboard.flowpipe.com/",
+    image: "",
+  },
 ];
 
 export const experiences = [
@@ -177,11 +199,11 @@ export const experiences = [
     color: "#f093fb",
   },
   {
-    company: "AIPTEK",
+    company: "AIPTEK (Formerly StepX)",
     role: "Junior Software Developer",
     location: "Hyderabad, India",
     fromDate: "Apr 2025",
-    toDate: "Present",
+    toDate: "Nov 2025",
     points: [
       "Improved backend responses with microservices architecture",
       "Implemented role based authentication",
@@ -189,6 +211,21 @@ export const experiences = [
       "Implemented real time inventory updates",
     ],
     color: "#667eea",
+  },
+  {
+    company: "Wyto (Formerly NTAR)",
+    role: "Software Developer",
+    location: "Hyderabad, India",
+    fromDate: "Nov 2025",
+    toDate: "Sep 2026",
+    points: [
+      "Implemented PCI-DSS v4.x scale authentication", 
+      "Maintained clean technical, hld, lld, architecture, flow, database design documentations", 
+      "Designed a secure and scalable step based architecture for onboarding",
+      "End to end development and documentation ownership of a project from local to production environments",
+      "Implemented third party API integration for KYC",
+    ],
+    color: "#f093fb",
   },
 ];
 
