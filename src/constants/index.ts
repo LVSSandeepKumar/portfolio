@@ -191,10 +191,9 @@ export const experiences = [
     fromDate: "Feb 2025",
     toDate: "Apr 2025",
     points: [
-      "Designed the db for a cdms application",
+      "Designed PostgreSQL schemas for a cdms application",
       "Implemented ETLs operations to read from pdfs, xlsx etc",
-      "Implemented paginations and filters in REST APIs",
-      "Integrated REST APIs with frontend",
+      "Built a scalable backend with 70+ modules in microservices architecture"
     ],
     color: "#f093fb",
   },
